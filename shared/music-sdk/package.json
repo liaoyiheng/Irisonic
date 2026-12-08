@@ -1,0 +1,19 @@
+{
+  "name": "@irisonic/music-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared JS music source SDK bundler for Irisonic clients (Android / Desktop).",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:android": "node build.mjs"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "he": "^1.2.0",
+    "pako": "^2.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

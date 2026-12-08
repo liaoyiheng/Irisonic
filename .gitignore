@@ -1,0 +1,43 @@
+# Local VPS secrets / SSH keys
+VPS/
+
+# Irisonic Cloud Server (Rust)
+services/irisonic-server/.env
+services/irisonic-server/data/
+services/irisonic-server/target/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Local Qt installer log
+/aqtinstall.log
+
+# Release & Distribution Outputs
+dist/
+
+# Android / Gradle / Kotlin
+build/
+.gradle/
+.kotlin/
+local.properties
+keystore.properties
+*.hprof
+.cxx/
+*.keystore
+!apps/android/app/debug.keystore
+
+# Shared JS SDK (Node)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Desktop (reserved)
+apps/desktop/bin/
+apps/desktop/obj/
+apps/desktop/target/
+apps/desktop/out/

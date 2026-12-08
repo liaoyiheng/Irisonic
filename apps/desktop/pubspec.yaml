@@ -1,0 +1,54 @@
+name: irisonic_desktop
+description: Irisonic music player for Windows.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.14.0 <4.0.0'
+  flutter: '>=3.50.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  media_kit: 1.2.6
+  smtc_windows: 1.1.0
+  hotkey_manager: 0.2.3
+  tray_manager: 0.5.2
+  window_manager: 0.5.1
+  flutter_acrylic: 1.1.4
+  desktop_multi_window: 0.3.1
+  dio: 5.9.0
+  cookie_jar: 4.0.9
+  ffi: 2.1.4
+  pointycastle: 4.0.0
+  sqlite3: 3.1.1
+  path: 1.9.1
+  path_provider: 2.1.5
+  file_selector: 1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+dependency_overrides:
+  flutter_rust_bridge: 2.11.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sdk/music-sdk-bundle.js
+    - assets/sdk/user-api-preload.js
+    - assets/tray/irisonic.ico
+    - assets/tray/tray_dark_taskbar.ico
+    - assets/tray/tray_light_taskbar.ico
+    - assets/tray/tray_color.ico
+    - assets/brand/brand_icon_dark_256.png
+    - assets/brand/brand_icon_dark_512.png
+    - assets/brand/brand_icon_light_256.png
+    - assets/brand/brand_icon_light_512.png
+  shaders:
+    - assets/shaders/cover_fluid.frag
